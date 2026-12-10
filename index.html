@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#65172e">
+  <meta name="description" content="Explore the RK Sweets & Juices catalogue and contact your preferred branch for availability and WhatsApp orders.">
+  <title>RK Sweets & Juices | Taste worth sharing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Fresh favourites, familiar flavours <span>•</span> Five branches across Hyderabad</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="RK Sweets and Juices home">
+      <span class="brand-mark">RK</span>
+      <span class="brand-copy"><strong>RK Sweets <em>&</em> Juices</strong><small>Hygiene. Quality. Taste.</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#about">Our story</a><a href="#catalogue">Catalogue</a><a href="#cakes">Custom cakes</a><a href="#branches">Branches</a>
+      <a class="nav-cta" href="#order">Order on WhatsApp <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A little sweetness goes a long way</p>
+        <h1>Made for sharing.<br><span>Remembered for taste.</span></h1>
+        <p class="hero-intro">Discover traditional sweets, savouries, pickles, podulu, cakes and refreshing juices from RK Sweets & Juices.</p>
+        <div class="hero-actions"><a class="button button-light" href="#catalogue">Explore the catalogue <span>↓</span></a><a class="text-link" href="#branches">Find your branch <span>↗</span></a></div>
+        <div class="hero-note"><span class="note-dot"></span> Choose a branch to check availability and send an enquiry on WhatsApp.</div>
+      </div>
+      <div class="hero-art" aria-label="Decorative illustration of Indian sweets">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="sweet-plate"><span class="sweet sweet-a"></span><span class="sweet sweet-b"></span><span class="sweet sweet-c"></span><span class="sweet sweet-d"></span><span class="sweet sweet-e"></span><span class="plate-leaf">✦</span></div>
+        <div class="art-label label-top">TRADITIONAL<br>FAVOURITES</div><div class="art-label label-bottom">A TASTE OF<br>CELEBRATION</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><strong>5</strong><span>Branches</span></div><div><strong>40+</strong><span>Traditional sweets</span></div><div><strong>1 day</strong><span>Advance notice for custom cakes</span></div><div><strong>WhatsApp</strong><span>Direct branch enquiries</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-kicker">01 / ABOUT RK</div>
+      <div class="intro-content"><h2>Good food brings<br><i>people together.</i></h2><div><p>RK Sweets & Juices brings together a varied selection of Indian sweets, savouries, pickles, spice powders, packed foods, cakes and beverages.</p><p>Explore the catalogue, select the branch you’d like to contact, and send your enquiry directly through WhatsApp. The branch team can confirm availability, pricing and order details.</p></div></div>
+    </section>
+
+    <section class="catalogue section-wrap" id="catalogue">
+      <div class="section-heading">
+        <div><div class="section-kicker">02 / THE CATALOGUE</div><h2>Find your <i>favourite.</i></h2><p>Browse the range. Product availability can vary by branch.</p></div>
+        <div class="branch-inline"><label for="branchSelect">Your preferred branch</label><select id="branchSelect" aria-label="Select a branch"></select></div>
+      </div>
+      <div class="catalogue-tools"><div class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search products in English or Telugu…" aria-label="Search products"></div><div class="category-tabs" id="categoryTabs" aria-label="Filter by category"></div></div>
+      <div class="availability-banner"><span class="availability-icon">i</span><span><strong>Availability: Contact branch (శాఖను సంప్రదించండి)</strong><small>Please confirm availability and price with your selected branch before ordering.</small></span></div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="catalogue-foot"><span id="resultCount"></span><span>Product names are shown in English and Telugu for convenience.</span></div>
+    </section>
+
+    <section class="cake-section" id="cakes">
+      <div class="cake-decor">✳</div>
+      <div class="cake-copy"><div class="section-kicker light-kicker">03 / MADE FOR YOUR MOMENT</div><h2>A cake for<br><i>your kind of celebration.</i></h2><p>Planning a birthday, anniversary or another special occasion? Send us your cake requirements and the selected branch can get back to you.</p><div class="advance-note"><span>01</span><span><strong>Please order at least one day in advance.</strong><small>Final design, availability and pricing are confirmed by the branch.</small></span></div></div>
+      <form class="cake-form" id="cakeForm">
+        <h3>Custom cake enquiry <span>కస్టమ్ కేక్ వివరాలు</span></h3>
+        <div class="form-grid">
+          <label>Your name<input name="name" required placeholder="Name"></label>
+          <label>Occasion<input name="occasion" required placeholder="Birthday, anniversary…"></label>
+          <label>Preferred flavour<input name="flavour" placeholder="Your preferred flavour"></label>
+          <label>Approx. size<input name="size" placeholder="e.g. 1 kg (if known)"></label>
+          <label>Required date<input name="date" type="date" required></label>
+          <label>Selected branch<select name="branch" id="cakeBranch"></select></label>
+          <label class="full-field">Design / message / other instructions<textarea name="details" rows="3" placeholder="Describe the cake you have in mind…"></textarea></label>
+        </div>
+        <button class="button button-dark" type="submit">Send cake enquiry on WhatsApp <span>↗</span></button>
+        <p class="form-foot">Your enquiry opens a WhatsApp message to the selected branch. The branch will confirm the order.</p>
+      </form>
+    </section>
+
+    <section class="branches section-wrap" id="branches">
+      <div class="section-heading"><div><div class="section-kicker">04 / COME SAY HELLO</div><h2>Five branches.<br><i>One familiar name.</i></h2></div><p class="branch-explain">Choose the branch most convenient for you. Tap its WhatsApp button for product enquiries and orders.</p></div>
+      <div class="branch-grid" id="branchGrid"></div>
+      <p class="address-note">Only branch areas have been provided so far. Please contact the branch for its exact address and current timings.</p>
+    </section>
+
+    <section class="order-band" id="order"><div><div class="section-kicker light-kicker">05 / READY WHEN YOU ARE</div><h2>Let’s make your<br><i>next order easy.</i></h2></div><div class="order-band-right"><p>Select your branch above, then send a product or cake enquiry directly on WhatsApp.</p><a class="button button-light" id="mainOrderLink" href="#branches">Choose a branch <span>↗</span></a></div></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">RK</span><span class="brand-copy"><strong>RK Sweets <em>&</em> Juices</strong><small>Hygiene. Quality. Taste.</small></span></a><div class="footer-right"><span>Traditional favourites, made for sharing.</span><span>© <span id="year"></span> RK Sweets & Juices</span></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
